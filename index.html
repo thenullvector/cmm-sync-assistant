@@ -1,0 +1,240 @@
+<title>隐私政策 · 蝉妈妈内部数据同步助手</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --surface: #ffffff;
+    --ink: #1c2230;
+    --ink-2: #4a5265;
+    --ink-3: #7b8496;
+    --line: #e4e7ec;
+    --line-strong: #d3d8e0;
+    --accent: #2f54c9;
+    --accent-soft: #eef1fb;
+    --radius: 14px;
+    --maxw: 720px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1218;
+      --surface: #171b23;
+      --ink: #e8ebf1;
+      --ink-2: #b0b7c5;
+      --ink-3: #7d8598;
+      --line: #262b35;
+      --line-strong: #333947;
+      --accent: #8aa0f0;
+      --accent-soft: #1b2131;
+    }
+  }
+  :root[data-theme="light"] {
+    --bg: #f5f6f8; --surface: #ffffff; --ink: #1c2230; --ink-2: #4a5265;
+    --ink-3: #7b8496; --line: #e4e7ec; --line-strong: #d3d8e0;
+    --accent: #2f54c9; --accent-soft: #eef1fb;
+  }
+  :root[data-theme="dark"] {
+    --bg: #0f1218; --surface: #171b23; --ink: #e8ebf1; --ink-2: #b0b7c5;
+    --ink-3: #7d8598; --line: #262b35; --line-strong: #333947;
+    --accent: #8aa0f0; --accent-soft: #1b2131;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+      "Hiragino Sans GB", "Microsoft YaHei", "Source Han Sans SC", sans-serif;
+    line-height: 1.75;
+    font-size: 16px;
+    letter-spacing: 0.01em;
+  }
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 56px 24px 96px; }
+
+  header.doc {
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 28px;
+    margin-bottom: 40px;
+  }
+  .eyebrow {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+    font-weight: 600;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 34px);
+    line-height: 1.25;
+    margin: 0 0 12px;
+    font-weight: 700;
+    text-wrap: balance;
+    letter-spacing: -0.01em;
+  }
+  .lede { color: var(--ink-2); font-size: 16px; margin: 0; max-width: 60ch; }
+  .meta {
+    display: flex; flex-wrap: wrap; gap: 8px 20px;
+    margin-top: 22px; font-size: 13.5px; color: var(--ink-3);
+    font-variant-numeric: tabular-nums;
+  }
+  .meta b { color: var(--ink-2); font-weight: 600; }
+
+  section { margin-top: 40px; }
+  h2 {
+    font-size: 19px; font-weight: 680; margin: 0 0 14px;
+    display: flex; align-items: baseline; gap: 12px;
+    letter-spacing: -0.005em;
+  }
+  h2 .num {
+    font-size: 13px; color: var(--accent);
+    font-variant-numeric: tabular-nums; font-weight: 700;
+    flex: none; min-width: 1.5em;
+  }
+  p { margin: 0 0 14px; color: var(--ink-2); }
+  p strong { color: var(--ink); font-weight: 600; }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 4px 24px;
+    margin-top: 16px;
+  }
+  ul.data { list-style: none; margin: 0; padding: 0; }
+  ul.data > li {
+    padding: 16px 0;
+    border-top: 1px solid var(--line);
+  }
+  ul.data > li:first-child { border-top: none; }
+  .d-name { font-weight: 640; color: var(--ink); display: block; margin-bottom: 2px; }
+  .d-desc { color: var(--ink-2); font-size: 15px; }
+
+  ul.plain { margin: 0 0 14px; padding-left: 1.2em; color: var(--ink-2); }
+  ul.plain li { margin: 6px 0; padding-left: 4px; }
+  ul.plain li::marker { color: var(--accent); }
+
+  .callout {
+    background: var(--accent-soft);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    padding: 18px 22px;
+    margin-top: 16px;
+    color: var(--ink);
+    font-size: 15px;
+  }
+  .callout strong { font-weight: 680; }
+
+  code {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.88em;
+    background: var(--accent-soft);
+    padding: 1px 6px;
+    border-radius: 5px;
+    color: var(--ink);
+  }
+  a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+
+  footer.doc {
+    margin-top: 56px; padding-top: 24px;
+    border-top: 1px solid var(--line);
+    color: var(--ink-3); font-size: 13.5px;
+  }
+</style>
+
+<div class="wrap">
+  <header class="doc">
+    <span class="eyebrow">隐私政策 · Privacy Policy</span>
+    <h1>蝉妈妈内部数据同步助手</h1>
+    <p class="lede">本扩展是蝉妈妈（利妈约）公司的内部工具，仅供已绑定公司钉钉账号的内部员工使用。本政策说明扩展会处理哪些数据、用于什么目的、以及数据流向何处。</p>
+    <div class="meta">
+      <span><b>生效日期：</b>2026 年 7 月 18 日</span>
+      <span><b>适用对象：</b>公司内部员工</span>
+      <span><b>扩展 ID：</b>beebplplpjccpbkdanafnldkidkecige</span>
+    </div>
+  </header>
+
+  <section>
+    <h2><span class="num">01</span>适用范围</h2>
+    <p>本扩展不面向公众，也不向外部用户提供任何功能。只有在扩展内通过公司统一登录（钉钉）完成员工身份绑定后，扩展才会工作。未绑定公司账号时，扩展不采集、不上传任何数据。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">02</span>我们处理哪些数据</h2>
+    <p>为完成"把员工本人名下的业务数据同步到公司内部工作台"这一唯一用途，扩展会处理以下数据：</p>
+    <div class="card">
+      <ul class="data">
+        <li>
+          <span class="d-name">员工身份信息</span>
+          <span class="d-desc">通过公司钉钉登录获得的员工标识（如姓名、企业邮箱），用于确认使用者为内部员工，并将同步的数据按员工归集。不读取你的 Google 账号信息。</span>
+        </li>
+        <li>
+          <span class="d-name">登录会话凭证</span>
+          <span class="d-desc">仅读取你在公司内部系统（下方列出的域名）中已登录会话的 Cookie，以你本人身份调用这些系统的接口，避免重复登录。不读取上述范围以外任何网站的 Cookie。</span>
+        </li>
+        <li>
+          <span class="d-name">业务数据</span>
+          <span class="d-desc">从公司内部系统读取的、属于你名下的业务记录（付费客户、订单、跟进记录等），同步至公司内部数据工作台用于统一查询与分析。</span>
+        </li>
+        <li>
+          <span class="d-name">接口结构信息</span>
+          <span class="d-desc">被动记录你在这些内部系统中用到的接口的结构（路径、参数、返回字段等元数据），用于减少重复的对接开发。此项不涉及你个人的浏览历史或与工作无关的活动。</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">03</span>数据流向与共享</h2>
+    <div class="callout">
+      <strong>你的数据只发送到公司自有的内网服务器</strong>（<code>sales.cds8.cn</code>），不发送给 Anthropic、Google 或任何其他第三方。我们不出售、不出租、不以任何形式对外转让你的数据。
+    </div>
+    <p>扩展与公司内部服务器之间通过加密/内网通道传输数据，仅传输完成上述用途所必需的内容。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">04</span>访问的域名范围</h2>
+    <p>扩展仅申请访问以下公司内部或公司在用系统的域名，不访问列表以外的任何网站：</p>
+    <ul class="plain">
+      <li><code>cmm-newadmin.limayao.com</code> —— 公司商业化后台</li>
+      <li><code>ai-hub-gateway.limayao.com</code> —— 公司统一登录网关</li>
+      <li><code>account.tanmarket.cn</code> —— 公司在用的探马 SCRM</li>
+      <li><code>bi.aliyun.com</code> —— 公司 QuickBI 报表</li>
+      <li><code>sales.cds8.cn</code> —— 公司内部数据工作台</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">05</span>本地存储</h2>
+    <p>扩展会在浏览器本地保存自身的配置与运行状态（员工绑定信息、各系统同步状态、任务进度），用于维持登录与同步功能。这些内容仅存于你本机的扩展存储中，不包含与功能无关的个人数据。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">06</span>数据保留与删除</h2>
+    <p>同步到公司内部工作台的业务数据，按公司内部数据管理规定保留，可由数据所有者或管理员在工作台中清除。你在扩展中<strong>退出登录</strong>即可解除身份绑定并停止一切数据采集；卸载扩展会清除其在本机保存的全部本地状态。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">07</span>你的权利</h2>
+    <p>作为数据所有者，你可以随时在扩展中退出登录、停止同步，或联系公司内部数据团队查询、更正、删除你名下已同步的数据。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">08</span>政策更新</h2>
+    <p>本政策如有变更，将更新本页顶部的生效日期。因扩展为内部工具，重大变更会通过公司内部渠道通知相关员工。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">09</span>联系方式</h2>
+    <p>对本政策或数据处理有任何疑问，请联系扩展维护者：<a href="mailto:shiqwang@gmail.com">shiqwang@gmail.com</a>，或通过公司内部渠道联系数据团队。</p>
+  </section>
+
+  <footer class="doc">
+    蝉妈妈内部数据同步助手 · 公司内部工具 · 本页仅用于说明扩展的数据处理方式。
+  </footer>
+</div>
